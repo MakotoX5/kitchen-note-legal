@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy | キッチンノート / Kitchen Note</title>
+<style>
+  body { font-family: -apple-system, sans-serif; max-width: 800px; margin: 0 auto; padding: 24px 16px; color: #333; line-height: 1.7; }
+  h1 { color: #5C3A1A; border-bottom: 2px solid #F5A878; padding-bottom: 10px; }
+  h2 { color: #5C3A1A; margin-top: 32px; }
+  .lang-toggle { display: flex; gap: 10px; margin-bottom: 24px; }
+  .lang-toggle a { padding: 6px 16px; border-radius: 20px; text-decoration: none; background: #FDE8D8; color: #5C3A1A; font-weight: bold; }
+  .lang-toggle a.active { background: #C48B5A; color: white; }
+  .section-ja, .section-en { display: none; }
+  .section-ja.active, .section-en.active { display: block; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #eee; color: #999; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<h1>🍳 キッチンノート / Kitchen Note</h1>
+
+<div class="lang-toggle">
+  <a href="#" class="active" onclick="showLang('ja');return false;">日本語</a>
+  <a href="#" onclick="showLang('en');return false;">English</a>
+</div>
+
+<div class="section-ja active">
+  <h1>プライバシーポリシー</h1>
+  <p>最終更新日：2026年7月12日</p>
+  <p>キッチンノート（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めます。</p>
+
+  <h2>1. 収集する情報</h2>
+  <p>本アプリは、クラウド同期機能をご利用いただく場合に、以下の情報を収集します：</p>
+  <ul>
+    <li>メールアドレス（アカウント作成・ログイン時）</li>
+    <li>アプリ内で作成したメモ・カテゴリデータ（クラウド同期時）</li>
+  </ul>
+  <p>クラウド同期を利用しない場合、すべてのデータはデバイス内のみに保存され、外部には送信されません。</p>
+
+  <h2>2. 情報の利用目的</h2>
+  <ul>
+    <li>ユーザー認証およびアカウント管理</li>
+    <li>複数デバイス間でのデータ同期</li>
+    <li>アプリの機能提供・改善</li>
+  </ul>
+
+  <h2>3. 第三者サービス</h2>
+  <p>本アプリはGoogle Firebase（Firebase Authentication・Cloud Firestore）を使用しています。収集したデータはGoogleのサーバーに保存されます。Googleのプライバシーポリシーについては<a href="https://policies.google.com/privacy">こちら</a>をご覧ください。</p>
+
+  <h2>4. データの保存・削除</h2>
+  <p>アカウントを削除したい場合は、pk25creations@gmail.com までご連絡ください。保存されているすべてのデータを削除します。</p>
+
+  <h2>5. 第三者への提供</h2>
+  <p>本アプリは、法律上の要請がある場合を除き、ユーザーのデータを第三者に提供・販売・共有しません。</p>
+
+  <h2>6. 広告・アナリティクス</h2>
+  <p>本アプリは広告を表示せず、アナリティクスによるデータ収集も行いません。</p>
+
+  <h2>7. お問い合わせ</h2>
+  <p>プライバシーに関するご質問は下記までご連絡ください：<br>
+  📧 pk25creations@gmail.com</p>
+</div>
+
+<div class="section-en">
+  <h1>Privacy Policy</h1>
+  <p>Last updated: July 12, 2026</p>
+  <p>Kitchen Note ("the App") is committed to protecting your privacy.</p>
+
+  <h2>1. Information We Collect</h2>
+  <p>When you use the cloud sync feature, we collect:</p>
+  <ul>
+    <li>Email address (for account creation and login)</li>
+    <li>Notes and category data you create (when cloud sync is enabled)</li>
+  </ul>
+  <p>If you do not use cloud sync, all data is stored locally on your device and is never sent to any server.</p>
+
+  <h2>2. How We Use Your Information</h2>
+  <ul>
+    <li>User authentication and account management</li>
+    <li>Syncing data across multiple devices</li>
+    <li>Providing and improving app features</li>
+  </ul>
+
+  <h2>3. Third-Party Services</h2>
+  <p>The App uses Google Firebase (Firebase Authentication and Cloud Firestore). Data is stored on Google's servers. Please refer to <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> for more details.</p>
+
+  <h2>4. Data Retention & Deletion</h2>
+  <p>To delete your account and all associated data, please contact us at pk25creations@gmail.com and we will remove your data promptly.</p>
+
+  <h2>5. Data Sharing</h2>
+  <p>We do not sell, trade, or share your personal information with third parties, except as required by law.</p>
+
+  <h2>6. Advertising & Analytics</h2>
+  <p>The App does not display ads and does not collect analytics data.</p>
+
+  <h2>7. Contact</h2>
+  <p>For privacy-related questions, please contact:<br>
+  📧 pk25creations@gmail.com</p>
+</div>
+
+<footer>© 2026 Kitchen Note</footer>
+
+<script>
+function showLang(lang) {
+  document.querySelectorAll('.section-ja, .section-en').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.lang-toggle a').forEach(el => el.classList.remove('active'));
+  document.querySelector('.section-' + lang).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
